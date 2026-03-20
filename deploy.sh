@@ -2,11 +2,15 @@
 # Deploy ACKO prototype to GitHub Pages
 # Run from Terminal: ./deploy.sh
 
-set -e
 cd "$(dirname "$0")"
 
 echo "Pushing to GitHub..."
-git push -u origin main
+if git push -u origin main; then
+  echo "Push succeeded."
+else
+  echo "Push failed (run this script from Terminal where you're logged into GitHub)."
+  echo "Continuing to open Pages settings..."
+fi
 
 echo ""
 echo "Opening GitHub Pages settings..."

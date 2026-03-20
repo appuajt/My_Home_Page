@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=375, initial-scale=1" />
+  <title>Screen 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --white: #ffffff;
+      --dark-bg: #121212;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #b8b8bc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 32px 16px 64px;
+      font-family: var(--font);
+    }
+
+    /* ── Phone frame ── */
+    .phone {
+      width: 375px;
+      height: 812px;
+      background: #f0edf6;
+      border-radius: 44px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 40px 100px rgba(0,0,0,0.45), 0 0 0 1px rgba(0,0,0,0.14);
+    }
+    .phone-scroll {
+      height: 100%;
+      overflow-y: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .phone-scroll::-webkit-scrollbar { display: none; }
+
+    /* ── Status bar ── */
+    .status-bar {
+      background: var(--white);
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .status-bar .time {
+      font-weight: 700; font-size: 13px; color: #1a1030;
+    }
+
+    /* ── Content area ── */
+    .content {
+      padding: 20px 16px 100px;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+
+    .page-title {
+      font-size: 24px; font-weight: 700; color: #1a1030;
+      letter-spacing: -0.5px; line-height: 1.2;
+    }
+    .page-sub {
+      font-size: 13px; color: rgba(30,15,60,0.45);
+      margin-top: -8px;
+    }
+
+    /* Placeholder card */
+    .placeholder-card {
+      background: linear-gradient(145deg, rgba(255,255,255,0.85) 0%, rgba(240,235,255,0.70) 100%);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(120,80,240,0.10);
+      border-radius: 18px;
+      padding: 24px 18px;
+      box-shadow: 0 2px 12px rgba(80,50,180,0.08);
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .placeholder-card h3 {
+      font-size: 15px; font-weight: 600; color: #1a1030;
+    }
+    .placeholder-card p {
+      font-size: 12px; color: rgba(30,15,60,0.50); line-height: 1.5;
+    }
+
+    /* ── Bottom nav ── */
+    .bottom-nav-wrap {
+      position: absolute; bottom: 0; left: 0;
+      width: 375px; display: flex; flex-direction: column;
+    }
+    .bottom-nav {
+      background: linear-gradient(180deg, rgba(255,255,255,0.85) 0%, rgba(245,242,252,0.98) 100%);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      padding: 8px 0 6px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .home-indicator {
+      background: rgba(245,242,252,0.98);
+      height: 14px; display: flex; align-items: center; justify-content: center;
+    }
+    .home-indicator-bar {
+      width: 76px; height: 2px; background: #1a1030; border-radius: 100px;
+    }
+  </style>
+</head>
+<body>
+<div class="phone">
+  <div class="phone-scroll">
+
+    <!-- Status bar -->
+    <div class="status-bar">
+      <span class="time">23:10</span>
+      <div></div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <h1 class="page-title">New Screen</h1>
+      <p class="page-sub">Ready to design — start adding content here</p>
+
+      <div class="placeholder-card">
+        <h3>Card 1</h3>
+        <p>This is a blank canvas. Replace this with your new design.</p>
+      </div>
+
+      <div class="placeholder-card">
+        <h3>Card 2</h3>
+        <p>All the shared styles (glass tiles, purple theme, Inter font) are pre-loaded.</p>
+      </div>
+    </div>
+
+  </div><!-- /phone-scroll -->
+
+  <!-- Bottom nav -->
+  <div class="bottom-nav-wrap">
+    <div class="bottom-nav">
+    </div>
+    <div class="home-indicator">
+      <div class="home-indicator-bar"></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

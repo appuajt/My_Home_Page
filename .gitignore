@@ -13,3 +13,6 @@ venv/
 .vscode/
 *.swp
 *.swo
+
+# Nested projects
+acko-essentials/
